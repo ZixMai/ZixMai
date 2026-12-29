@@ -1,13 +1,13 @@
 ## Hi there 👋
 
-I'm Alex, 20 y. o. ✨Moscow Aviation Institute 8th Faculty student✨, make things work by creating an exciting backend
+I'm Alex, 21 y. o. ✨Moscow Aviation Institute 8th Faculty student✨, make things work by creating an exciting backend
 
 Here are some info about me:
 
-- 📫 You can contact me on [![telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zixrend)
-- 🔭 I’m currently working on MAI 806 department's web and desktop projects
+- 📫 You can contact me on [![telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zixrend_work)
+- 🔭 I’m ex T-Bank intern and I’m currently supporting MAI 806 department's web and desktop projects
 - 🌱 I’m currently learning Golang and Java
-- ⚡ Fun fact: I’m looking for help with internship
+- ⚡ Fun fact: Looking for a new work place
 
 # 💻 Tech Stack:
 # Most relevant
